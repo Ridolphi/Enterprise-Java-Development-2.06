@@ -1,0 +1,33 @@
+ONLINE BANKING SYSTEM - CLASS DIAGRAM
+
+Classes:
+- User
+  - username: String
+  - password: String
+  - accounts: List<Account>
+  + transferFunds(amount: Money, toAccount: Account): boolean
+  + withdraw(amount: Money): boolean
+  + deposit(amount: Money): boolean
+
+- Admin extends User
+  + freezeAccount(account: Account): void
+  + unfreezeAccount(account: Account): void
+
+- Account
+  - accountNumber: String
+  - balance: Money
+  - isFrozen: boolean
+  + getBalance(): Money
+  + setBalance(amount: Money): void
+
+- Money
+  - amount: BigDecimal
+  - currency: String
+  + add(amount: Money): Money
+  + subtract(amount: Money): Money
+  + compareTo(amount: Money): int
+
+Relationships:
+- User has 1..* Accounts
+- Admin inherits from User
+- Account uses Money for balance operations

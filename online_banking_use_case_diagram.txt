@@ -1,0 +1,15 @@
+ONLINE BANKING SYSTEM - USE CASE DIAGRAM
+
+Actors:
+- User
+- Admin
+
+Use Cases:
+- Transfer Funds (User)
+- Withdraw from Account (User)
+- Deposit to Account (User)
+- Freeze Account (Admin)
+
+Relationships:
+- User can perform: Transfer, Withdraw, Deposit
+- Admin can perform: Freeze Account
